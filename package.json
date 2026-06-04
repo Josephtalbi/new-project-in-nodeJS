@@ -2,7 +2,7 @@
   "name": "improts",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "app.js",
   "dependencies": {
     "accepts": "^2.0.0",
     "bcrypt": "^6.0.0",
