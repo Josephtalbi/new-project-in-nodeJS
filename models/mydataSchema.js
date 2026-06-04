@@ -4,7 +4,8 @@ const Schema = mongoose.Schema;
 
 // define the Schema (the structure of the article)
 const articleSchema = new Schema({
-  userNameee: String
+  username: String,
+  age: String
 });
 
 
