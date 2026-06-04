@@ -1,5 +1,7 @@
 node_modules
-test
-user
-public
-views
+test.txt
+git status
+package.json
+package-lock.json
+editing.txt
+first
